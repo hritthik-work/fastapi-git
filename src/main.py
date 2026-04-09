@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.responses import RedirectResponse
 
-from app.api.routes import router
+from src.api.routes import router
 
 app = FastAPI(title="FastAPI App")
 
